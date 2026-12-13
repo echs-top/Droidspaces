@@ -5,12 +5,12 @@
     "description": "Custom Alpine Linux rootfs.",
     "architecture": "aarch64",
     "file": "Alpine-Lite",
-    "download_url": "https://github.com/echs-top/Droidspaces/releases/download/v20261206-070113/Alpine-Lite-Droidspaces-rootfs-aarch64-20261206-v20261206-070113.tar.xz",
-    "size_bytes": 6197900,
-    "version": "v20261206-070113",
-    "build_date": "20261206",
+    "download_url": "https://github.com/echs-top/Droidspaces/releases/download/v20261213-125844/Alpine-Lite-Droidspaces-rootfs-aarch64-20261213-v20261213-125844.tar.xz",
+    "size_bytes": 6197584,
+    "version": "v20261213-125844",
+    "build_date": "20261213",
     "author": "Droidspaces developers",
-    "sha256": "600700e409c30ef7b0561e1b5a21b804b8c6445d523516afafd0f4fe7228642e"
+    "sha256": "4c766eccaa4b6ad5dcf7f8a7a24b0a00cad4e4c9d8ee1cce17f77b061b501a6e"
   },
   {
     "name": "Debian 13 - Lite",
@@ -18,11 +18,11 @@
     "description": "Custom Debian 13 rootfs.",
     "architecture": "aarch64",
     "file": "Debian-13-Lite",
-    "download_url": "https://github.com/echs-top/Droidspaces/releases/download/v20261206-070113/Debian-13-Lite-Droidspaces-rootfs-aarch64-20261206-v20261206-070113.tar.xz",
-    "size_bytes": 52418452,
-    "version": "v20261206-070113",
-    "build_date": "20261206",
+    "download_url": "https://github.com/echs-top/Droidspaces/releases/download/v20261213-125844/Debian-13-Lite-Droidspaces-rootfs-aarch64-20261213-v20261213-125844.tar.xz",
+    "size_bytes": 52451244,
+    "version": "v20261213-125844",
+    "build_date": "20261213",
     "author": "Droidspaces developers",
-    "sha256": "d156d946ab91779af4bd55c68c1669fd2a26507fff25d2fd308a9f4656616801"
+    "sha256": "eb43b75d4f5692dc7b339527c1584dffae53a980ec2322d346bf1631a7f9bcfe"
   }
 ]
